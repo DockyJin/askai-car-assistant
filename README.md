@@ -172,3 +172,7 @@ python tools/make_manual.py manual.txt app/src/main/assets/manual.tsv
 - 标准的 `USAGE_ASSISTANCE_NAVIGATION_GUIDANCE` 仍被当成音乐流。要进入导航音量通道，需要用 `USAGE_MEDIA` 加上内容类型 `6`，这是比亚迪自定义的值。
 
 另外，千问实时接口的联网搜索和工具调用不能同时开启，所以每种模式只用其中一种。
+
+## 开源许可
+
+本项目采用 [MIT 许可证](LICENSE)。允许使用、修改、商用和再分发，请保留版权和许可声明。
