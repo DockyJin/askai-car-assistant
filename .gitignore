@@ -1,0 +1,20 @@
+# 构建产物
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+*.apk
+local.properties
+
+# 签名证书和密码：只留在自己电脑上
+*.keystore
+*.jks
+keystore.properties
+
+# 用户手册的文字版权归车企所有，请用自己的手册生成（见 README）
+app/src/main/assets/manual.tsv
+*.pdf
+
+# adb 工具
+platform-tools/
